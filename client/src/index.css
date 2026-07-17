@@ -1,0 +1,111 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:Inter,Segoe UI,sans-serif;
+  background:#0f172a;
+  color:#fff;
+  overflow-x:hidden;
+}
+
+a{
+  text-decoration:none;
+  color:inherit;
+}
+
+button{
+  font-family:inherit;
+  transition:.3s;
+}
+
+button:hover{
+  transform:translateY(-2px);
+}
+
+input,
+textarea,
+select{
+  outline:none;
+  font-family:inherit;
+}
+
+img{
+  max-width:100%;
+  display:block;
+}
+
+section{
+  padding:80px 8%;
+}
+
+.container{
+  max-width:1400px;
+  margin:auto;
+}
+
+::-webkit-scrollbar{
+  width:10px;
+}
+
+::-webkit-scrollbar-track{
+  background:#111827;
+}
+
+::-webkit-scrollbar-thumb{
+  background:#2563eb;
+  border-radius:20px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+  background:#1d4ed8;
+}
+
+::selection{
+  background:#2563eb;
+  color:#fff;
+}
+
+.card{
+  background:#111827;
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:18px;
+}
+
+.gradient{
+  background:linear-gradient(135deg,#2563eb,#1d4ed8);
+}
+
+.text-primary{
+  color:#3b82f6;
+}
+
+.text-muted{
+  color:#94a3b8;
+}
+
+.shadow{
+  box-shadow:0 20px 45px rgba(0,0,0,.25);
+}
+
+@media(max-width:992px){
+
+section{
+padding:60px 5%;
+}
+
+}
+
+@media(max-width:768px){
+
+section{
+padding:45px 20px;
+}
+
+}
