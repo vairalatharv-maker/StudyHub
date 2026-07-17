@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "http://localhost:5000/api",
+  baseURL: "https://studyhub-54xd.onrender.com/api",
   timeout: 10000,
   headers: {
     "Content-Type": "application/json",
@@ -49,6 +49,5 @@ export const noteAPI = {
 
 export const paymentAPI = {
   createOrder: (data) => API.post("/payment/create-order", data),
-  verifyPayment: (data) =>
-    API.post("/payment/verify", data),
+  verifyPayment: (data) => API.post("/payment/verify", data),
 };
